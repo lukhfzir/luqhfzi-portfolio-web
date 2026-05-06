@@ -11,6 +11,7 @@ import VPN from "./pages/VPN";
 import Website from "./pages/Website";
 import ComputerServices from "./pages/ComputerServices";
 import Etsy from "./pages/Etsy";
+import Automation from "./pages/Automation";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/website" element={<Website />} />
             <Route path="/computer-services" element={<ComputerServices />} />
             <Route path="/etsy" element={<Etsy />} />
+            <Route path="/automation" element={<Automation />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Layout>

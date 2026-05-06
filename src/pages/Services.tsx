@@ -49,6 +49,17 @@ const Services = () => {
       link: "/computer-services",
     },
     {
+      title: "System Automation",
+      description: "Automate deployments and network device configuration end-to-end",
+      benefits: [
+        "Auto deployment with Docker & GitHub Actions",
+        "Network automation via Ansible & Netmiko",
+        "Centralized dashboard with real-time logs",
+      ],
+      turnaround: "1-2 weeks",
+      link: "/automation",
+    },
+    {
       title: "Small-Business IT Support",
       description: "Reliable IT support for growing businesses",
       benefits: [

@@ -14,6 +14,7 @@ const Navigation = () => {
     { name: "VPN", path: "/vpn" },
     { name: "Website", path: "/website" },
     { name: "Computer Services", path: "/computer-services" },
+    { name: "Automation", path: "/automation" },
     { name: "Etsy", path: "/etsy" },
   ];
 
