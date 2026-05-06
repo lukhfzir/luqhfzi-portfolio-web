@@ -1,24 +1,44 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
 
-  const navLinks = [
-    { name: "Home", path: "/" },
-    { name: "Profile", path: "/profile" },
-    { name: "Services", path: "/services" },
+  const servicesLinks = [
+    { name: "All Services", path: "/services" },
     { name: "VPN", path: "/vpn" },
     { name: "Website", path: "/website" },
     { name: "Computer Services", path: "/computer-services" },
     { name: "Automation", path: "/automation" },
+  ];
+
+  const mainLinks = [
+    { name: "Home", path: "/" },
+    { name: "Profile", path: "/profile" },
+  ];
+
+  const trailingLinks = [
     { name: "Etsy", path: "/etsy" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
+  const isServicesActive = servicesLinks.some((l) => isActive(l.path));
+
+  const linkClass = (active: boolean) =>
+    `px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
+      active
+        ? "text-primary bg-secondary"
+        : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
+    }`;
 
   return (
     <nav className="fixed top-0 w-full bg-background/95 backdrop-blur-sm border-b border-border z-50">
@@ -30,16 +50,33 @@ const Navigation = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-1">
-            {navLinks.map((link) => (
-              <Link
-                key={link.path}
-                to={link.path}
-                className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                  isActive(link.path)
-                    ? "text-primary bg-secondary"
-                    : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
-                }`}
-              >
+            {mainLinks.map((link) => (
+              <Link key={link.path} to={link.path} className={linkClass(isActive(link.path))}>
+                {link.name}
+              </Link>
+            ))}
+
+            <DropdownMenu>
+              <DropdownMenuTrigger className={`${linkClass(isServicesActive)} inline-flex items-center gap-1 outline-none`}>
+                Services
+                <ChevronDown className="h-4 w-4" />
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="start" className="bg-background border border-border">
+                {servicesLinks.map((link) => (
+                  <DropdownMenuItem key={link.path} asChild>
+                    <Link
+                      to={link.path}
+                      className={`w-full cursor-pointer ${isActive(link.path) ? "text-primary" : ""}`}
+                    >
+                      {link.name}
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
+
+            {trailingLinks.map((link) => (
+              <Link key={link.path} to={link.path} className={linkClass(isActive(link.path))}>
                 {link.name}
               </Link>
             ))}
@@ -59,16 +96,37 @@ const Navigation = () => {
         {/* Mobile Navigation */}
         {isOpen && (
           <div className="md:hidden py-4 space-y-1">
-            {navLinks.map((link) => (
+            {mainLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsOpen(false)}
-                className={`block px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                  isActive(link.path)
-                    ? "text-primary bg-secondary"
-                    : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
-                }`}
+                className={`block ${linkClass(isActive(link.path))}`}
+              >
+                {link.name}
+              </Link>
+            ))}
+
+            <div className="pt-2 pb-1 px-4 text-xs uppercase tracking-wider text-muted-foreground">
+              Services
+            </div>
+            {servicesLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                onClick={() => setIsOpen(false)}
+                className={`block ml-2 ${linkClass(isActive(link.path))}`}
+              >
+                {link.name}
+              </Link>
+            ))}
+
+            {trailingLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                onClick={() => setIsOpen(false)}
+                className={`block ${linkClass(isActive(link.path))}`}
               >
                 {link.name}
               </Link>
