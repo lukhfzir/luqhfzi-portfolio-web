@@ -15,11 +15,11 @@ const Footer = () => {
               <span>lukhfzi@gmail.com</span>
             </a>
             <a
-              href="tel:+60111795864"
+              href="tel:+601117958647"
               className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
             >
               <Phone className="h-5 w-5" />
-              <span>011-17958647</span>
+              <span>+60 11-1795 8647</span>
             </a>
           </div>
         </div>
