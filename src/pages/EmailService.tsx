@@ -36,7 +36,7 @@ const EmailService = () => {
   const packages = [
     {
       name: "Small Team Package",
-      price: "RM80",
+      price: "Contact for quote",
       accent: "border-green-500/40",
       dot: "bg-green-500",
       features: [
@@ -47,7 +47,7 @@ const EmailService = () => {
     },
     {
       name: "Medium Team Package",
-      price: "RM400",
+      price: "Contact for quote",
       accent: "border-blue-500/40",
       dot: "bg-blue-500",
       features: [
@@ -58,7 +58,7 @@ const EmailService = () => {
     },
     {
       name: "Large Team Package",
-      price: "RM2500",
+      price: "Contact for quote",
       accent: "border-purple-500/40",
       dot: "bg-purple-500",
       features: [
@@ -130,7 +130,7 @@ const EmailService = () => {
                     <span className={`h-3 w-3 rounded-full ${p.dot}`} />
                     <CardTitle className="text-lg">{p.name}</CardTitle>
                   </div>
-                  <div className="text-4xl font-extrabold">{p.price}</div>
+                  <div className="text-2xl font-extrabold">{p.price}</div>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   {p.features.map((f, idx) => (

@@ -65,7 +65,7 @@ const Services = () => {
       benefits: [
         "Gmail account setup with naming conventions",
         "Department structure (sales, support, admin)",
-        "Packages from RM80 to RM2500",
+        "Flexible packages for small to large teams",
       ],
       turnaround: "1-3 days",
       link: "/email-service",
