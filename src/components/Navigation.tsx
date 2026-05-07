@@ -19,6 +19,7 @@ const Navigation = () => {
     { name: "Website", path: "/website" },
     { name: "Computer Services", path: "/computer-services" },
     { name: "Automation", path: "/automation" },
+    { name: "Business Email Setup", path: "/email-service" },
   ];
 
   const mainLinks = [

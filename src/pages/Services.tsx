@@ -60,6 +60,17 @@ const Services = () => {
       link: "/automation",
     },
     {
+      title: "Business Email Setup (Gmail)",
+      description: "Create, organize, and manage company email accounts for your team",
+      benefits: [
+        "Gmail account setup with naming conventions",
+        "Department structure (sales, support, admin)",
+        "Packages from RM80 to RM2500",
+      ],
+      turnaround: "1-3 days",
+      link: "/email-service",
+    },
+    {
       title: "Small-Business IT Support",
       description: "Reliable IT support for growing businesses",
       benefits: [
