@@ -13,6 +13,7 @@ import ComputerServices from "./pages/ComputerServices";
 import Etsy from "./pages/Etsy";
 import Automation from "./pages/Automation";
 import EmailService from "./pages/EmailService";
+import Gallery from "./pages/Gallery";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -34,6 +35,7 @@ const App = () => (
             <Route path="/etsy" element={<Etsy />} />
             <Route path="/automation" element={<Automation />} />
             <Route path="/email-service" element={<EmailService />} />
+            <Route path="/gallery" element={<Gallery />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Layout>
