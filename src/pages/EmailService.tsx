@@ -35,34 +35,37 @@ const EmailService = () => {
 
   const packages = [
     {
-      name: "Small Team Package",
-      price: "$20",
+      name: "1 – 9 Accounts",
+      price: "$1.99",
+      unit: "/account",
       accent: "border-green-500/40",
       dot: "bg-green-500",
       features: [
-        "Up to 5 email accounts",
+        "Per-account pricing",
         "Basic setup",
         "Standard naming structure",
       ],
     },
     {
-      name: "Medium Team Package",
-      price: "$95",
+      name: "10 – 99 Accounts",
+      price: "$1.50",
+      unit: "/account",
       accent: "border-blue-500/40",
       dot: "bg-blue-500",
       features: [
-        "Up to 100 email accounts",
+        "Per-account pricing",
         "Organized team structure",
         "Department setup (sales, support, admin)",
       ],
     },
     {
-      name: "Large Team Package",
-      price: "$595",
+      name: "100 – 999 Accounts",
+      price: "$1.00",
+      unit: "/account",
       accent: "border-purple-500/40",
       dot: "bg-purple-500",
       features: [
-        "Up to 1000 email accounts",
+        "Per-account pricing",
         "Full company setup",
         "Admin configuration",
         "Structured organization",
@@ -120,7 +123,7 @@ const EmailService = () => {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-center mb-3">Simple Pricing</h2>
           <p className="text-center text-muted-foreground mb-10">
-            Choose the package that fits your team size
+            Pay per account — the more you need, the less you pay per account
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {packages.map((p, i) => (
@@ -130,7 +133,7 @@ const EmailService = () => {
                     <span className={`h-3 w-3 rounded-full ${p.dot}`} />
                     <CardTitle className="text-lg">{p.name}</CardTitle>
                   </div>
-                  <div className="text-4xl font-extrabold">{p.price}</div>
+                  <div className="text-4xl font-extrabold">{p.price}<span className="text-lg font-medium text-muted-foreground">{p.unit}</span></div>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   {p.features.map((f, idx) => (

@@ -65,7 +65,7 @@ const Services = () => {
       benefits: [
         "Gmail account setup with naming conventions",
         "Department structure (sales, support, admin)",
-        "Flexible packages for small to large teams",
+        "Volume-based per-account pricing ($1.00–$1.99)",
       ],
       turnaround: "1-3 days",
       link: "/email-service",
