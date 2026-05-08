@@ -123,7 +123,7 @@ const EmailService = () => {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-center mb-3">Simple Pricing</h2>
           <p className="text-center text-muted-foreground mb-10">
-            Choose the package that fits your team size
+            Pay per account — the more you need, the less you pay per account
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {packages.map((p, i) => (
@@ -133,7 +133,7 @@ const EmailService = () => {
                     <span className={`h-3 w-3 rounded-full ${p.dot}`} />
                     <CardTitle className="text-lg">{p.name}</CardTitle>
                   </div>
-                  <div className="text-4xl font-extrabold">{p.price}</div>
+                  <div className="text-4xl font-extrabold">{p.price}<span className="text-lg font-medium text-muted-foreground">{p.unit}</span></div>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   {p.features.map((f, idx) => (
