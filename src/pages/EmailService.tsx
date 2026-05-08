@@ -35,34 +35,37 @@ const EmailService = () => {
 
   const packages = [
     {
-      name: "Small Team Package",
-      price: "$20",
+      name: "1 – 9 Accounts",
+      price: "$1.99",
+      unit: "/account",
       accent: "border-green-500/40",
       dot: "bg-green-500",
       features: [
-        "Up to 5 email accounts",
+        "Per-account pricing",
         "Basic setup",
         "Standard naming structure",
       ],
     },
     {
-      name: "Medium Team Package",
-      price: "$95",
+      name: "10 – 99 Accounts",
+      price: "$1.50",
+      unit: "/account",
       accent: "border-blue-500/40",
       dot: "bg-blue-500",
       features: [
-        "Up to 100 email accounts",
+        "Per-account pricing",
         "Organized team structure",
         "Department setup (sales, support, admin)",
       ],
     },
     {
-      name: "Large Team Package",
-      price: "$595",
+      name: "100 – 999 Accounts",
+      price: "$1.00",
+      unit: "/account",
       accent: "border-purple-500/40",
       dot: "bg-purple-500",
       features: [
-        "Up to 1000 email accounts",
+        "Per-account pricing",
         "Full company setup",
         "Admin configuration",
         "Structured organization",
