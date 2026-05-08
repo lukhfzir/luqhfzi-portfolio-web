@@ -28,6 +28,7 @@ const Navigation = () => {
   ];
 
   const trailingLinks = [
+    { name: "Gallery", path: "/gallery" },
     { name: "Etsy", path: "/etsy" },
   ];
 
