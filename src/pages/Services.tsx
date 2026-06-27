@@ -71,6 +71,17 @@ const Services = () => {
       link: "/email-service",
     },
     {
+      title: "IoT Project Development",
+      description: "End-to-end smart device solutions with sensors, connectivity, and dashboards",
+      benefits: [
+        "Device integration and firmware setup",
+        "Wi-Fi, MQTT, and cloud connectivity",
+        "Real-time monitoring dashboard",
+      ],
+      turnaround: "1-4 weeks",
+      link: "/iot-project",
+    },
+    {
       title: "Small-Business IT Support",
       description: "Reliable IT support for growing businesses",
       benefits: [
