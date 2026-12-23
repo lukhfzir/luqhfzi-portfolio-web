@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import EbookCard from "@/components/EbookCard";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import netdash from "@/assets/gallery/netdash-console.svg";
 import h3c from "@/assets/gallery/cisco-to-h3c-switch-replacement.svg";
@@ -108,6 +109,8 @@ const Gallery = () => {
               Examples of projects I have built, shown as illustrations. Open one to see the details.
             </p>
           </div>
+
+          <EbookCard className="mb-10" />
 
           <div className="flex flex-wrap justify-center gap-2 mb-10" role="group" aria-label="Filter by category">
             {categories.map((c) => (

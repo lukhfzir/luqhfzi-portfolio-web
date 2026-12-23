@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import EbookCard from "@/components/EbookCard";
 import {
   ArrowRight,
   Bot,
@@ -125,6 +126,13 @@ const Home = () => {
               </CardContent>
             </Card>
           </div>
+        </div>
+      </section>
+
+      {/* Picture book */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <EbookCard />
         </div>
       </section>
 
