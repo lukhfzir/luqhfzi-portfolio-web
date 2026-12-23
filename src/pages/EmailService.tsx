@@ -127,7 +127,7 @@ const EmailService = () => {
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {packages.map((p, i) => (
-              <Card key={i} className={`bg-card border-2 ${p.accent}`}>
+              <Card key={i} className={`bg-card border-2 flex flex-col h-full ${p.accent}`}>
                 <CardHeader>
                   <div className="flex items-center gap-2 mb-2">
                     <span className={`h-3 w-3 rounded-full ${p.dot}`} />
@@ -135,14 +135,14 @@ const EmailService = () => {
                   </div>
                   <div className="text-4xl font-extrabold">{p.price}<span className="text-lg font-medium text-muted-foreground">{p.unit}</span></div>
                 </CardHeader>
-                <CardContent className="space-y-3">
+                <CardContent className="flex flex-col gap-3 flex-1">
                   {p.features.map((f, idx) => (
                     <div key={idx} className="flex items-start gap-2">
                       <CheckCircle className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
                       <span className="text-sm">{f}</span>
                     </div>
                   ))}
-                  <Button className="w-full mt-4" asChild>
+                  <Button className="w-full mt-auto" asChild>
                     <a href="#contact">Choose Plan</a>
                   </Button>
                 </CardContent>

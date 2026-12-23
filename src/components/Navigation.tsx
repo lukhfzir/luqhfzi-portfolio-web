@@ -47,8 +47,8 @@ const Navigation = () => {
     <nav className="fixed top-0 w-full bg-background/95 backdrop-blur-sm border-b border-border z-50">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <Link to="/" className="text-xl font-bold text-primary">
-            Lukman Hafizi
+          <Link to="/" aria-label="Lukman Hafizi, home" className="font-bold text-xl text-primary rounded-md">
+            LH
           </Link>
 
           {/* Desktop Navigation */}

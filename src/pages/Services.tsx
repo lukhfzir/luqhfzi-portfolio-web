@@ -118,12 +118,12 @@ const Services = () => {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
           {services.map((service) => (
-            <Card key={service.title} className="bg-gradient-card border-card-border shadow-sm hover:border-primary/50 transition-colors">
+            <Card key={service.title} className="bg-gradient-card border-card-border shadow-sm hover:border-primary/50 transition-colors flex flex-col h-full">
               <CardHeader>
                 <CardTitle className="text-xl">{service.title}</CardTitle>
                 <p className="text-sm text-muted-foreground">{service.description}</p>
               </CardHeader>
-              <CardContent className="space-y-4">
+              <CardContent className="flex flex-col gap-4 flex-1">
                 <div className="space-y-2">
                   {service.benefits.map((benefit, idx) => (
                     <div key={idx} className="flex items-start gap-2">
@@ -146,7 +146,7 @@ const Services = () => {
                     <span>{service.turnaround}</span>
                   </div>
                 )}
-                <Button className="w-full" asChild>
+                <Button className="w-full mt-auto" asChild>
                   <a href="#contact">Get a Quote</a>
                 </Button>
               </CardContent>

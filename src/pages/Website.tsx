@@ -95,8 +95,8 @@ const Website = () => {
               {pricingTiers.map((tier, index) => (
                 <Card
                   key={index}
-                  className={`bg-card ${
-                    tier.popular ? "border-primary shadow-lg scale-105" : ""
+                  className={`bg-card flex flex-col h-full ${
+                    tier.popular ? "border-primary shadow-lg" : ""
                   }`}
                 >
                   <CardHeader>
@@ -110,8 +110,8 @@ const Website = () => {
                       {tier.price}
                     </div>
                   </CardHeader>
-                  <CardContent>
-                    <ul className="space-y-3 mb-6">
+                  <CardContent className="flex flex-col flex-1">
+                    <ul className="space-y-3 mb-6 flex-1">
                       {tier.features.map((feature, idx) => (
                         <li key={idx} className="flex items-start gap-2">
                           <Check className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
@@ -120,7 +120,7 @@ const Website = () => {
                       ))}
                     </ul>
                     <Button
-                      className="w-full"
+                      className="w-full mt-auto"
                       variant={tier.popular ? "default" : "outline"}
                       asChild
                     >
