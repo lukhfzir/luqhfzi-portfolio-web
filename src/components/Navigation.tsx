@@ -21,17 +21,19 @@ const Navigation = () => {
     { name: "Automation", path: "/automation" },
     { name: "Business Email Setup", path: "/email-service" },
     { name: "IoT Project", path: "/iot-project" },
+    { name: "Digital Products (Etsy)", path: "/etsy" },
   ];
 
   const mainLinks = [
     { name: "Home", path: "/" },
-    { name: "Profile", path: "/profile" },
-  ];
+      ];
 
   const trailingLinks = [
-    { name: "Gallery", path: "/gallery" },
-    { name: "Etsy", path: "/etsy" },
+    { name: "Work", path: "/gallery" },
+    { name: "About", path: "/profile" },
   ];
+
+  const quoteHref = "mailto:lukhfzi@gmail.com?subject=Quote%20request";
 
   const isActive = (path: string) => location.pathname === path;
   const isServicesActive = servicesLinks.some((l) => isActive(l.path));
@@ -83,12 +85,16 @@ const Navigation = () => {
                 {link.name}
               </Link>
             ))}
+            <Button size="sm" className="ml-2" asChild>
+              <a href={quoteHref}>Get a quote</a>
+            </Button>
           </div>
 
           {/* Mobile Menu Button */}
           <Button
             variant="ghost"
             size="icon"
+            aria-label={isOpen ? "Close menu" : "Open menu"}
             className="md:hidden"
             onClick={() => setIsOpen(!isOpen)}
           >
@@ -134,6 +140,9 @@ const Navigation = () => {
                 {link.name}
               </Link>
             ))}
+            <Button className="w-full mt-2" asChild>
+              <a href={quoteHref}>Get a quote</a>
+            </Button>
           </div>
         )}
       </div>

@@ -25,7 +25,7 @@ const projects: Project[] = [
   {
     title: "NetDash: network operations console",
     description:
-      "One audited web console that replaced Telnet sessions, text backups and spreadsheets. It covers about 150 Cisco switches, with 128 routes and 1,040 automated tests.",
+      "What you get: one audited web console in place of Telnet sessions, text backups and spreadsheets. Built for about 150 Cisco switches, with 128 routes and 1,040 automated tests.",
     image: netdash,
     category: "Networking",
     tags: ["Python", "Flask", "SQLite", "D3.js", "SNMP", "CDP", "Nginx"],
@@ -34,7 +34,7 @@ const projects: Project[] = [
   {
     title: "Cisco to H3C switch replacement",
     description:
-      "Cisco configurations converted to H3C Comware 7 and corrected on the installed switch. Old and new configurations are compared before cutover, which has caught missing VLAN and uplink settings.",
+      "What you get: a safer switch swap. Old and new configurations are compared before cutover, which has caught missing VLAN and uplink settings.",
     image: h3c,
     category: "Networking",
     tags: ["Cisco IOS", "H3C Comware 7", "VLANs", "Trunks"],
@@ -42,7 +42,7 @@ const projects: Project[] = [
   {
     title: "Zabbix campus monitoring",
     description:
-      "Availability checks, host groups and email notification for about 300 devices. Scripts create switch and UPS hosts in bulk.",
+      "What you get: email alerts when a device goes down. Used for about 300 devices, with scripts that add new hosts in bulk.",
     image: zabbix,
     category: "Monitoring",
     tags: ["Zabbix", "ICMP", "Python", "JSON-RPC API", "SMTP"],
@@ -50,7 +50,7 @@ const projects: Project[] = [
   {
     title: "Self-hosted platform and backups",
     description:
-      "Several web applications published through Cloudflare Tunnel, with daily, weekly and monthly backup sets. Storage was expanded to about 939 GB.",
+      "What you get: web apps hosted without opening router ports, with daily, weekly and monthly backups so you can recover old versions.",
     image: platform,
     category: "Infrastructure",
     tags: ["Dell OptiPlex", "Ubuntu", "LVM", "Nginx", "Cloudflare Tunnel", "rsync"],
@@ -58,7 +58,7 @@ const projects: Project[] = [
   {
     title: "Proxmox and local AI lab",
     description:
-      "Private language models for coding support. An AI virtual machine with 16 vCPU and 64 GB memory is reached through Open WebUI and an API.",
+      "What I built: a private AI assistant on my own server, so code and data stay in-house. Reached through Open WebUI and an API.",
     image: lab,
     category: "Infrastructure",
     tags: ["PowerEdge R630", "Proxmox VE", "Ollama", "Open WebUI", "Qwen2.5-Coder"],
@@ -66,7 +66,7 @@ const projects: Project[] = [
   {
     title: "Ansible Laravel deployment",
     description:
-      "Repeatable server builds for single-server and split application and database deployments. Setup time was reduced by 80%.",
+      "What you get: the same server build every time, on one server or split across application and database servers. Setup time cut by 80%.",
     image: ansible,
     category: "Automation",
     tags: ["Ansible", "Ubuntu", "PHP-FPM", "Nginx", "MySQL", "Redis"],
@@ -74,7 +74,7 @@ const projects: Project[] = [
   {
     title: "Kad Kahwin Digital",
     description:
-      "A live wedding e-card platform where couples design a card, collect RSVPs and receive guest photographs. Moved from Node.js to Laravel in November 2026.",
+      "What you get: a live wedding e-card site. Couples design a card, collect RSVPs and receive guest photos. Open it at wedding.luqhfzi.com.",
     image: kad,
     category: "Web",
     tags: ["Laravel 12", "Alpine.js", "MySQL"],
@@ -83,7 +83,7 @@ const projects: Project[] = [
   {
     title: "Robotics and coding teaching",
     description:
-      "Teaching robotics and coding to children and teenagers, and correcting sketches, wiring, board settings and communication faults.",
+      "What you get: patient help with Arduino-style robotics and coding, from wiring and board settings to fixing code and communication faults.",
     image: robotics,
     category: "Teaching",
     tags: ["Arduino", "C and C++", "Wiring", "Sketches"],
@@ -103,9 +103,9 @@ const Gallery = () => {
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Project Gallery</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-4">Work</h1>
             <p className="text-xl text-muted-foreground">
-              Illustrations of the networking, server and web projects I have worked on.
+              Examples of projects I have built, shown as illustrations. Open one to see the details.
             </p>
           </div>
 

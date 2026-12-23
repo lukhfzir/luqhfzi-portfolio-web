@@ -114,6 +114,9 @@ const Services = () => {
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             Freelance IT Services
           </h1>
+          <p className="text-xl text-muted-foreground">
+            Pick a service below, then email me for a quote.
+          </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">

@@ -12,7 +12,8 @@ const Footer = () => {
     <footer id="contact" className="border-t border-border bg-background-secondary">
       <div className="container mx-auto px-4 py-12">
         <div className="max-w-2xl mx-auto text-center">
-          <h3 className="text-2xl font-bold mb-6">Get In Touch</h3>
+          <h3 className="text-2xl font-bold mb-2">Get a quote</h3>
+          <p className="text-muted-foreground mb-6">Email me what you need and I will reply with a scope and price.</p>
           <div className="flex flex-wrap items-center justify-center gap-6">
             {contactLinks.map(({ href, label, icon: Icon }) => (
               <a key={href} href={href} className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
