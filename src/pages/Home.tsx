@@ -1,43 +1,44 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Award, Code, Server, Shield } from "lucide-react";
+import { ArrowRight, Code, Monitor, Network, Server } from "lucide-react";
 
 const Home = () => {
   const highlights = [
     {
-      icon: Award,
-      label: "Certified",
-      value: "CCNP • CCNA",
+      icon: Network,
+      label: "Campus network support",
+      value: "About 222 devices at Hospital Sungai Buloh",
     },
     {
-      icon: Server,
-      label: "Infrastructure",
-      value: "VMware • Ubuntu",
+      icon: Monitor,
+      label: "NetDash",
+      value: "Console for about 150 Cisco switches, developed with AI assistance",
     },
     {
       icon: Code,
-      label: "Monitoring",
-      value: "Elasticsearch • ELK",
+      label: "Ansible deployment",
+      value: "Cut server setup time by 80%",
     },
     {
-      icon: Shield,
-      label: "Security",
-      value: "VPN • Networking",
+      icon: Server,
+      label: "Self-hosted platform",
+      value: "Cloudflare Tunnel and rsync backups",
     },
   ];
 
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden">
+      <section className="relative py-20 md:py-32 overflow-hidden bg-gradient-hero">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl md:text-7xl font-extrabold mb-6 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-              Hi — I'm Luqhfzi
+          <div className="max-w-4xl mx-auto text-center motion-safe:animate-fade-in">
+            <p className="mb-4 font-medium text-muted-foreground">Lukman Hafizi</p>
+            <h1 className="text-4xl md:text-6xl font-extrabold mb-6 bg-gradient-primary bg-clip-text text-transparent">
+              Network Support Engineer
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-8">
-              DevOps • Networking • VPN & Web Services
+              Cisco and H3C switching, Python network automation, Ansible, and Linux
             </p>
             <Button size="lg" asChild className="text-lg px-8 py-6">
               <a href="#contact">
@@ -50,13 +51,12 @@ const Home = () => {
       </section>
 
       {/* Introduction */}
-      <section className="py-16 bg-secondary/30">
+      <section className="py-16 bg-background-secondary">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <p className="text-lg text-foreground/90 leading-relaxed">
-              Experienced DevOps and network engineer specializing in secure VPN setups, 
-              server infrastructure, and web services. Available for freelance projects 
-              and internship opportunities with expertise in automation, monitoring, and system administration.
+              I support the campus network at Hospital Sungai Buloh through CET Development.
+              I also take on freelance work in networking, Linux administration, and web development.
             </p>
           </div>
         </div>
@@ -66,8 +66,8 @@ const Home = () => {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-            {highlights.map((item, index) => (
-              <Card key={index} className="bg-card hover:bg-card/80 transition-colors border-border">
+            {highlights.map((item) => (
+              <Card key={item.label} className="bg-gradient-card border-card-border shadow-sm">
                 <CardContent className="p-6 text-center">
                   <item.icon className="h-8 w-8 text-primary mx-auto mb-4" />
                   <div className="text-sm text-muted-foreground mb-2">{item.label}</div>
@@ -80,13 +80,10 @@ const Home = () => {
       </section>
 
       {/* Quick Services Preview */}
-      <section className="py-16 bg-secondary/30">
+      <section className="py-16 bg-background-secondary">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">What I Offer</h2>
-            <p className="text-muted-foreground">
-              Professional IT services tailored to your needs
-            </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
@@ -96,13 +93,13 @@ const Home = () => {
                 link: "/vpn",
               },
               {
-                title: "Website Development",
-                description: "Modern, responsive websites with deployment included",
+                title: "Website Development and Hosting",
+                description: "Website development, deployment, and maintenance",
                 link: "/website",
               },
               {
                 title: "Server Administration",
-                description: "Complete server management and monitoring solutions",
+                description: "Linux server administration and monitoring",
                 link: "/computer-services",
               },
             ].map((service, index) => (

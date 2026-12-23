@@ -16,8 +16,8 @@ const Services = () => {
       link: "/vpn",
     },
     {
-      title: "Website Development & Deployment",
-      description: "Modern, responsive websites from design to deployment",
+      title: "Website development and hosting",
+      description: "Design, build, host, and maintain websites.",
       benefits: [
         "Custom responsive design",
         "Performance optimized",
@@ -25,6 +25,11 @@ const Services = () => {
       ],
       turnaround: "1-2 weeks",
       link: "/website",
+      example: {
+        name: "Kad Kahwin Digital",
+        url: "https://wedding.luqhfzi.com",
+        description: "A live wedding e-card site with RSVPs and guest photos, developed with AI assistance.",
+      },
     },
     {
       title: "Server & Network Administration",
@@ -53,11 +58,19 @@ const Services = () => {
       description: "Automate deployments and network device configuration end-to-end",
       benefits: [
         "Auto deployment with Docker & GitHub Actions",
-        "Network automation via Ansible & Netmiko",
+        "Server setup with Ansible",
         "Centralized dashboard with real-time logs",
       ],
       turnaround: "1-2 weeks",
       link: "/automation",
+    },
+    {
+      title: "Network automation and monitoring",
+      description: "Automate switch tasks with Python and monitor devices with Zabbix.",
+      benefits: [
+        "Switch configuration backups and comparisons",
+        "Device availability checks and email alerts",
+      ],
     },
     {
       title: "Business Email Setup (Gmail)",
@@ -95,20 +108,17 @@ const Services = () => {
   ];
 
   return (
-    <div className="min-h-screen py-20">
+    <div className="min-h-screen py-20 bg-gradient-hero">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto text-center mb-16">
+        <div className="max-w-4xl mx-auto text-center mb-16 motion-safe:animate-fade-in">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Professional IT Services
+            Freelance IT Services
           </h1>
-          <p className="text-xl text-muted-foreground">
-            Comprehensive solutions for your infrastructure, networking, and development needs
-          </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
-          {services.map((service, index) => (
-            <Card key={index} className="bg-card hover:border-primary/50 transition-all">
+          {services.map((service) => (
+            <Card key={service.title} className="bg-gradient-card border-card-border shadow-sm hover:border-primary/50 transition-colors">
               <CardHeader>
                 <CardTitle className="text-xl">{service.title}</CardTitle>
                 <p className="text-sm text-muted-foreground">{service.description}</p>
@@ -122,10 +132,20 @@ const Services = () => {
                     </div>
                   ))}
                 </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground pt-2">
-                  <Clock className="h-4 w-4" />
-                  <span>{service.turnaround}</span>
-                </div>
+                {service.example && (
+                  <p className="text-sm text-muted-foreground">
+                    <a href={service.example.url} className="font-medium text-primary underline underline-offset-4">
+                      {service.example.name}
+                    </a>
+                    {" · "}{service.example.description}
+                  </p>
+                )}
+                {service.turnaround && (
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground pt-2">
+                    <Clock className="h-4 w-4" />
+                    <span>{service.turnaround}</span>
+                  </div>
+                )}
                 <Button className="w-full" asChild>
                   <a href="#contact">Get a Quote</a>
                 </Button>

@@ -1,26 +1,25 @@
-import { Mail, Phone } from "lucide-react";
+import { Github, Linkedin, Mail, User } from "lucide-react";
+
+const contactLinks = [
+  { href: "https://profile.luqhfzi.com", label: "Full CV", icon: User },
+  { href: "https://github.com/lukhfzir", label: "GitHub", icon: Github },
+  { href: "https://linkedin.com/in/lukhfzi", label: "LinkedIn", icon: Linkedin },
+  { href: "mailto:lukhfzi@gmail.com", label: "lukhfzi@gmail.com", icon: Mail },
+];
 
 const Footer = () => {
   return (
-    <footer id="contact" className="border-t border-border bg-card">
+    <footer id="contact" className="border-t border-border bg-background-secondary">
       <div className="container mx-auto px-4 py-12">
         <div className="max-w-2xl mx-auto text-center">
           <h3 className="text-2xl font-bold mb-6">Get In Touch</h3>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-            <a
-              href="mailto:lukhfzi@gmail.com"
-              className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
-            >
-              <Mail className="h-5 w-5" />
-              <span>lukhfzi@gmail.com</span>
-            </a>
-            <a
-              href="tel:+601117958647"
-              className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
-            >
-              <Phone className="h-5 w-5" />
-              <span>+60 11-1795 8647</span>
-            </a>
+          <div className="flex flex-wrap items-center justify-center gap-6">
+            {contactLinks.map(({ href, label, icon: Icon }) => (
+              <a key={href} href={href} className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+                <Icon className="h-5 w-5" aria-hidden="true" />
+                <span>{label}</span>
+              </a>
+            ))}
           </div>
         </div>
 

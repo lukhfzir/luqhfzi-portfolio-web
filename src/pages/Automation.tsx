@@ -19,7 +19,7 @@ const Automation = () => {
       title: "Network Automation",
       points: [
         "Automatically configure routers, switches, and firewalls",
-        "Powered by Ansible and Netmiko",
+        "Python scripts for switch configuration and backups",
         "Apply configs across multiple devices in seconds",
       ],
     },
@@ -211,7 +211,7 @@ const Automation = () => {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">About</h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Built by a passionate developer focused on automation, DevOps, and network engineering.
+              Lukman Hafizi is a Network Support Engineer who uses Python for switch automation and Ansible for server setup.
             </p>
             <Button size="lg" asChild>
               <Link to="/profile">

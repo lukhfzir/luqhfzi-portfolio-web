@@ -48,7 +48,7 @@ const Navigation = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="text-xl font-bold text-primary">
-            Luqhfzi
+            Lukman Hafizi
           </Link>
 
           {/* Desktop Navigation */}
@@ -69,7 +69,7 @@ const Navigation = () => {
                   <DropdownMenuItem key={link.path} asChild>
                     <Link
                       to={link.path}
-                      className={`w-full cursor-pointer ${isActive(link.path) ? "text-primary" : ""}`}
+                      className={`w-full cursor-pointer ${isActive(link.path) ? "bg-secondary font-medium" : ""}`}
                     >
                       {link.name}
                     </Link>
